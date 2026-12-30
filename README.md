@@ -1,55 +1,57 @@
-<h1 align="center">Hi, I'm Samer 👋</h1>
-<h3 align="center">Cybersecurity student at Carleton University · Cloud security · Detection & incident response</h3>
- 
 <p align="center">
-  <a href="https://linkedin.com/in/samer-frangieh-b0504521b"><img src="https://img.shields.io/badge/LinkedIn-Samer%20Frangieh-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:samerfrangieh1@gmail.com"><img src="https://img.shields.io/badge/Email-samerfrangieh1%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://samerfrangieh.com"><img src="assets/banner.svg" width="100%" alt="Samer Frangieh. Cybersecurity student at Carleton University. Network security, cloud detection and incident response."></a>
 </p>
-## About me
- 
-- 🎓 4th-year Computer Science (Cybersecurity stream) at **Carleton University**, Ottawa
-- 🔐 Incoming **Cyber Security Analyst** co-op at **RBC** (Cryptographic Services, PKI) — Winter 2027
-- 📡 **Deep Packet Inspection QA Engineer** co-op at **Nokia** — traffic analysis and DDoS detection on the 7750 SR
-- 🏛️ Previously IT at the **RCMP** and the **Royal Canadian Mint** (Secret clearance)
-- 📜 CompTIA Security+ · Microsoft AZ-900
-- 🌱 Currently learning: cloud detection engineering, Terraform, and application security
-- 🔎 Open to **Summer 2027** security internships
-## What I'm building
- 
-### ☁️ [Cloud Detection & Response Lab](https://github.com/SamerFrangieh/cloud-detection-lab) — *in progress*
-A small, deliberately vulnerable "company" in AWS, built with Terraform, that I attack and then defend.
-- CloudTrail (including S3 data events) and VPC Flow Logs, shipped into **Elastic SIEM** through S3 → SQS
-- Real attack techniques run with **Stratus Red Team**, mapped to **MITRE ATT&CK** ([attack log](https://github.com/SamerFrangieh/cloud-detection-lab/blob/main/docs/attacks.md))
-- Next up: custom detection rules for every technique and an automated Lambda response that disables compromised access keys
-### 🛡️ AppSec & DevSecOps Pipeline — *coming soon*
-A containerized Flask app on Kubernetes that I threat-model (STRIDE), pentest with Burp Suite, and protect with a GitHub Actions pipeline (Semgrep, OWASP ZAP, Trivy, secrets scanning).
- 
-### 🧪 Earlier labs
-- **SOC Detection Lab** — Wazuh SIEM with custom rules, simulated SSH brute-force and log analysis
-- **Malware Analysis Lab** — sandboxed sample analysis and memory forensics with Volatility
-## Tools I work with
- 
-**Security:** 
-![Elastic](https://img.shields.io/badge/Elastic_SIEM-005571?logo=elastic&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?logo=splunk&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh-3BB0DB?logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-C8102E?logoColor=white)
- 
-**Cloud & infrastructure:** 
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?logoColor=white)
- 
-**Languages:** 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
- 
+
+<p align="center">
+  <a href="https://samerfrangieh.com"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://samerfrangieh.com/resume.pdf"><b>Resume</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/samer-frangieh-b0504521b/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://samerfrangieh.com/#contact"><b>Message me</b></a>
+</p>
+
+I'm a fourth-year Computer Science student in Carleton's cybersecurity stream, graduating December 2027. I build small environments, attack them, then work out how to catch it.
+
+**Open to security internships from May 2027.**
+
+## Projects
+
+<p align="center">
+  <a href="https://github.com/SamerFrangieh/cloud-detection-lab"><img src="assets/cards/cloud-detection-lab.svg" width="410" alt="Cloud Detection and Response Lab. Ran 8 attack techniques against a vulnerable AWS setup. My 7 rules caught them all."></a>
+  <a href="https://github.com/SamerFrangieh/soc_homelab"><img src="assets/cards/soc_homelab.svg" width="410" alt="SOC Detection Lab. Attacked my own network over SSH, then investigated 4,106 failed logins in Wazuh."></a>
+  <a href="https://github.com/SamerFrangieh/malware-analysis-lab"><img src="assets/cards/malware-analysis-lab.svg" width="410" alt="Malware Analysis Lab. Traced AsyncRAT from its disguised payload to its encrypted traffic."></a>
+  <a href="https://github.com/SamerFrangieh/appsec-devsecops-pipeline"><img src="assets/cards/appsec-devsecops-pipeline.svg" width="410" alt="AppSec and DevSecOps Pipeline. The plan: test a Flask app on Kubernetes, then scan every change automatically."></a>
+  <a href="https://github.com/SamerFrangieh/cyberpulse"><img src="assets/cards/cyberpulse.svg" width="410" alt="CyberPulse. A Flask app that scans a host with Nmap and looks it up on Shodan."></a>
+  <a href="https://github.com/SamerFrangieh/CaptureTheFlag-CyberFun"><img src="assets/cards/CaptureTheFlag-CyberFun.svg" width="410" alt="Capture the Flag. Bandit complete, levels 0 to 33. Linux, networking, privileges and Git."></a>
+</p>
+
+## Experience
+
+| Where | Role | When |
+|:--|:--|:--|
+| **RBC** | Cyber Security Analyst, co-op | Jan 2027 – Apr 2027 |
+| **Nokia** | Deep Packet Inspection QA Engineer, co-op | Sep 2026 – Jan 2027 |
+| **Royal Canadian Mint** | Operations Analyst | Sep 2025 – Jan 2026 |
+| **RCMP** | IT Technical Analyst | Aug 2024 – Sep 2025 |
+
+**Certifications:** CompTIA Security+ and Microsoft Azure Fundamentals (AZ-900)
+
+## Tools
+
+<p align="center">
+  <img src="assets/tools/aws.svg" width="98" alt="AWS">
+  <img src="assets/tools/azure.svg" width="98" alt="Azure">
+  <img src="assets/tools/terraform.svg" width="98" alt="Terraform">
+  <img src="assets/tools/docker.svg" width="98" alt="Docker">
+  <img src="assets/tools/linux.svg" width="98" alt="Linux">
+  <img src="assets/tools/kali-linux.svg" width="98" alt="Kali Linux">
+  <img src="assets/tools/elastic.svg" width="98" alt="Elastic">
+  <img src="assets/tools/splunk.svg" width="98" alt="Splunk">
+  <img src="assets/tools/wazuh.svg" width="98" alt="Wazuh">
+  <img src="assets/tools/wireshark.svg" width="98" alt="Wireshark">
+  <img src="assets/tools/python.svg" width="98" alt="Python">
+  <img src="assets/tools/bash.svg" width="98" alt="Bash">
+  <img src="assets/tools/sql.svg" width="98" alt="SQL">
+  <img src="assets/tools/java.svg" width="98" alt="Java">
+  <img src="assets/tools/cpp.svg" width="98" alt="C++">
+  <img src="assets/tools/git.svg" width="98" alt="Git">
+</p>
